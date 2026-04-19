@@ -11,11 +11,13 @@ import Write from './pages/Write'
 
 // ✅ Layout must RETURN JSX
 const Layout = () => (
-  <>
+  <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
     <Navbar />
-    <Outlet />
+    <main style={{ flex: 1 }}>
+      <Outlet />
+    </main>
     <Footer />
-  </>
+  </div>
 )
 
 // ✅ Router configuration
