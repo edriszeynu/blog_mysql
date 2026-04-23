@@ -31,7 +31,7 @@ const router = createBrowserRouter([
         element: <Home />
       },
       {
-        path: "single", // no leading slash
+        path: "post/:id",
         element: <Single />
       },
       {
